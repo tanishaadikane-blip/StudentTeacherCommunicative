@@ -1,0 +1,8 @@
+{
+  "name": "STUDENT FIRST",
+  "description": "One Platform. Smarter Learning. Better Management. AI-powered Student Information & Academic Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
